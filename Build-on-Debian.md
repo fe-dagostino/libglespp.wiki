@@ -65,7 +65,7 @@ git clone https://github.com/fe-dagostino/libglespp.git libgles++
 cd libgles++ 
 mkdir build 
 cd build
-cmake ../ -DFORCE_PIC=ON -DHAVE_OPENGL_ES_API=ON -DTARGET_NV_CARD=ON -DUSE_FREEIMAGE=ON -DUSE_AVCPP=OFF -DBUILD_GLPLAYER=OFF -DBUILD_GLES_GUI=ON 
+cmake ../ -DFORCE_PIC=ON -DTARGET_NV_CARD=ON -DUSE_FREEIMAGE=ON -DUSE_AVCPP=OFF -DBUILD_GLPLAYER=OFF -DBUILD_GLES_GUI=ON 
 make 
 make install 
 ldconfig 

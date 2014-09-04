@@ -20,7 +20,7 @@ cd glfw
 git checkout 3.0.4
 mkdir build 
 cd build
-cmake ../ -DGLFW_USE_EGL=ON -DGLFW_CLIENT_LIBRARY=glesv2 -DGLFW_BUILD_DOCS=OFF -DCMAKE_C_FLAGS:STRING="-DLINUX=1 -fPIC -O3 -DNDEBUG" 
+cmake ../ -DGLFW_BUILD_DOCS=OFF -DCMAKE_C_FLAGS:STRING="-DLINUX=1 -fPIC -O3 -DNDEBUG" 
 make 
 make install 
 ldconfig 

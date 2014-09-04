@@ -1,6 +1,3 @@
-Download and Install all dependencies
--------------------------------------
-
 In the following operation we are supposing to work with an ARM device that supports **hard float** *https://wiki.debian.org/ArmHardFloatPort* and **neon** *http://www.arm.com/products/processors/technologies/neon.php* also supposing to have **EGL** and **OpenGL ES 2.0**.
 
 **FEDLibrary** - *http://sourceforge.net/projects/fedlibrary/*

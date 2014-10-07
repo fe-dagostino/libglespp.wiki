@@ -1,5 +1,10 @@
 In the following operation we are supposing to work with Linux Debian distro with support to **OpenGL ES 2.0**.
 
+Other dependencies
+
+sudo apt-get install libglu1 libglu1-mesa libglu1-mesa-dev libgles2-mesa libgles2-mesa-dev libXi-dev libxxf86vm1 libxxf86vm-dev doxygen
+
+
 **FEDLibrary** - *http://sourceforge.net/projects/fedlibrary/*
 ```
 git clone git://git.code.sf.net/p/fedlibrary/git fedlibrary

@@ -47,6 +47,10 @@ cp -R glm/glm /usr/include/
 wget https://master.dl.sourceforge.net/project/freeimage/Source%20Distribution/3.16.0/FreeImage3160.zip
 unzip FreeImage3160.zip 
 cd FreeImage 
+vi Makefile.gnu
+```
+Add --std=c++11 to CXXFLAGS in order to force C++11 then save the file.
+```
 make 
 make install 
 ldconfig

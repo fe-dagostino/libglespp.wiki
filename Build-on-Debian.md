@@ -20,7 +20,7 @@ cd ../../
 
 **GLFW** - *http://www.glfw.org/*
 ```
-sudo apt-get install libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev
+sudo apt-get install libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev llibxxf86vm-dev
 sudo apt-get install libgles2-mesa-dev
 
 git clone https://github.com/glfw/glfw.git glfw 
@@ -73,6 +73,8 @@ cd ..
 
 **libgles++** - *here you are*
 ```
+sudo apt-get install libfreetype-dev
+
 git clone https://github.com/fe-dagostino/libglespp.git libgles++
 cd libgles++ 
 mkdir build 

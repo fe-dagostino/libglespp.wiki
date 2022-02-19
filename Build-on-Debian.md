@@ -53,7 +53,7 @@ ldconfig
 cd .. 
 ```
 
-**libsigc++** - *http://libsigc.sourceforge.net/*
+**libsigc++** - *https://wiki.linuxfromscratch.org/blfs/wiki/libsigc++*
 ```
 wget http://ftp.gnome.org/pub/GNOME/sources/libsigc++/2.3/libsigc++-2.3.1.tar.xz
 unxz libsigc++-2.3.1.tar.xz

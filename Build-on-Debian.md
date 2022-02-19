@@ -2,7 +2,7 @@ In the following operation we are supposing to work with Linux Debian distro wit
 
 Other dependencies
 
-sudo apt-get install libglu1 libglu1-mesa libglu1-mesa-dev libgles2-mesa libgles2-mesa-dev libfreetype6-dev libXi-dev libxxf86vm1 libxxf86vm-dev libxcursor1 libxcursor-dev doxygen
+sudo apt-get install libglu1 libglu1-mesa libglu1-mesa-dev libgles2-mesa libgles2-mesa-dev libfreetype6-dev libxi-dev libxxf86vm1 libxxf86vm-dev libxcursor1 libxcursor-dev doxygen
 
 
 **FEDLibrary** - *http://sourceforge.net/projects/fedlibrary/*
@@ -44,8 +44,8 @@ cp -R glm/glm /usr/include/
 
 **FreeImage** - *http://freeimage.sourceforge.net/*
 ```
-wget https://master.dl.sourceforge.net/project/freeimage/Source%20Distribution/3.16.0/FreeImage3160.zip
-unzip FreeImage3160.zip 
+wget https://master.dl.sourceforge.net/project/freeimage/Source%20Distribution/3.18.0/FreeImage3180.zip
+unzip FreeImage3180.zip 
 cd FreeImage 
 vi Makefile.gnu
 ```

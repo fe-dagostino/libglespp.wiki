@@ -74,6 +74,7 @@ cd ..
 **libgles++** - *here you are*
 ```
 sudo apt-get install libfreetype-dev
+sudo apt-get install libdevil-dev
 
 git clone https://github.com/fe-dagostino/libglespp.git libgles++
 cd libgles++ 

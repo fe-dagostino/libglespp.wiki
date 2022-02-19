@@ -44,7 +44,7 @@ cp -R glm/glm /usr/include/
 
 **FreeImage** - *http://freeimage.sourceforge.net/*
 ```
-wget https://master.dl.sourceforge.net/project/freeimage/Source%20Distribution/3.16.0/FreeImage3160.zip?viasf=1
+wget https://master.dl.sourceforge.net/project/freeimage/Source%20Distribution/3.16.0/FreeImage3160.zip
 unzip FreeImage3160.zip 
 cd FreeImage 
 make 

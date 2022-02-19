@@ -20,6 +20,8 @@ cd ../../
 
 **GLFW** - *http://www.glfw.org/*
 ```
+sudo apt-get install libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev
+
 git clone https://github.com/glfw/glfw.git glfw 
 cd glfw 
 git checkout 3.0.4

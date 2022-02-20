@@ -2,8 +2,9 @@ In the following operation we are supposing to work with Linux Debian distro wit
 
 Other dependencies
 
+```
 sudo apt-get install libglu1 libglu1-mesa libglu1-mesa-dev libgles2-mesa libgles2-mesa-dev libfreetype6-dev libxi-dev libxxf86vm1 libxxf86vm-dev libxcursor1 libxcursor-dev doxygen
-
+```
 
 **FEDLibrary** - *http://sourceforge.net/projects/fedlibrary/*
 ```

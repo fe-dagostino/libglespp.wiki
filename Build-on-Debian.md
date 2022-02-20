@@ -35,10 +35,10 @@ ldconfig
 cd ../../ 
 ```
 
-**OpenGL Mathematics (GLM)** - *http://glm.g-truc.net/0.9.5/index.html*
+**OpenGL Mathematics (GLM)** - *http://glm.g-truc.net/0.9.9/index.html*
 ```
-wget http://softlayer-ams.dl.sourceforge.net/project/ogl-math/glm-0.9.5.4/glm-0.9.5.4.zip
-unzip glm-0.9.5.4.zip 
+wget http://softlayer-ams.dl.sourceforge.net/project/ogl-math/glm-0.9.9.8/glm-0.9.9.8.zip
+unzip glm-0.9.9.8.zip 
 cp -R glm/glm /usr/include/ 
 ```
 

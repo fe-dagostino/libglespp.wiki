@@ -15,6 +15,9 @@ cd ../../
 
 **GLFW** - *http://www.glfw.org/*
 ```
+sudo apt-get install libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev llibxxf86vm-dev
+
+
 git clone https://github.com/glfw/glfw.git glfw 
 cd glfw 
 git checkout 3.0.4
@@ -27,10 +30,10 @@ ldconfig
 cd ../../ 
 ```
 
-**OpenGL Mathematics (GLM)** - *http://glm.g-truc.net/0.9.5/index.html*
+**OpenGL Mathematics (GLM)** - *http://glm.g-truc.net/0.9.9/index.html*
 ```
-wget http://softlayer-ams.dl.sourceforge.net/project/ogl-math/glm-0.9.5.4/glm-0.9.5.4.zip
-unzip glm-0.9.5.4.zip 
+wget http://softlayer-ams.dl.sourceforge.net/project/ogl-math/glm-0.9.9.8/glm-0.9.9.8.zip
+unzip glm-0.9.9.8.zip 
 cp -R glm/glm /usr/include/ 
 ```
 
@@ -38,9 +41,12 @@ cp -R glm/glm /usr/include/
 ```
 You can optimize this library using -mfloat-abi=hard option, do not use neon or you will get link error.
 
-wget http://garr.dl.sourceforge.net/project/freeimage/Source%20Distribution/3.16.0/FreeImage3160.zip 
-unzip FreeImage3160.zip 
-cd FreeImage 
+wget http://garr.dl.sourceforge.net/project/freeimage/Source%20Distribution/3.18.0/FreeImage3180.zip 
+unzip FreeImage3180.zip 
+cd FreeImage
+```
+Add --std=c++11 to CXXFLAGS in order to force C++11 then save the file.
+``` 
 make 
 make install 
 ldconfig
@@ -63,6 +69,9 @@ cd ..
 
 **libgles++** - *here you are*
 ```
+sudo apt-get install libfreetype-dev
+sudo apt-get install libdevil-dev                  # Required only if USE_DEVIL=ON
+
 git clone https://github.com/fe-dagostino/libglespp.git libgles++
 cd libgles++ 
 mkdir build 

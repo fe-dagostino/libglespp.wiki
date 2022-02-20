@@ -4,6 +4,7 @@ In the following operation we are supposing to work with an ARM device that supp
 ```
 git clone git://git.code.sf.net/p/fedlibrary/git fedlibrary
 cd fedlibrary 
+git checkout v3.2.0
 mkdir build 
 cd build
 cmake ../ -DHAVE_NEON=ON -DHAVE_HARD_FLOAT=ON -DFORCE_PIC=ON 

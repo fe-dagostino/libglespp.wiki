@@ -10,6 +10,7 @@ sudo apt-get install libglu1 libglu1-mesa libglu1-mesa-dev libgles2-mesa libgles
 ```
 git clone git://git.code.sf.net/p/fedlibrary/git fedlibrary
 cd fedlibrary 
+git checkout v3.2.0
 mkdir build 
 cd build
 cmake ../ -DFORCE_PIC=ON 
